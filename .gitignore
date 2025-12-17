@@ -1,0 +1,32 @@
+# python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# virtualenv
+.venv/
+venv/
+ENV/
+env/
+
+# ide
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# secrets
+.env
+.env.*
+!.env.example
+
+# builds / outputs
+dist/
+build/
+*.egg-info/
